@@ -1,0 +1,22 @@
+# 系统文件
+Thumbs.db
+.DS_Store
+*.swp
+*.swo
+
+# 编辑器
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# 备份
+*.backup
+*.bak
+
+# 临时文件
+temp/
+tmp/
+*.tmp
